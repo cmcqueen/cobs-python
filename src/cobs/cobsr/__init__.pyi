@@ -1,0 +1,16 @@
+from _typeshed import ReadableBuffer
+
+from cobs._version import (
+    VERSION_MAJOR as VERSION_MAJOR,
+    VERSION_MINOR as VERSION_MINOR,
+    VERSION_PATCH as VERSION_PATCH,
+    VERSION_STRING as VERSION_STRING,
+    __version__ as __version__,
+)
+
+class DecodeError(Exception): ...
+
+def encode(in_bytes: ReadableBuffer, /) -> bytes: ...
+def decode(in_bytes: ReadableBuffer, /) -> bytes: ...
+def encoding_overhead(source_len: int) -> int: ...
+def max_encoded_length(source_len: int) -> int: ...
